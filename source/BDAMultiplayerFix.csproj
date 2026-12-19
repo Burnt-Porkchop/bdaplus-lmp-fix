@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>BDAMultiplayerFix</AssemblyName>
+    <Version>2.5.11</Version>
+    <LangVersion>8.0</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>bin\</OutputPath>
+    <DebugType>none</DebugType>
+    <KSP Condition="'$(KSP)' == ''">..\..\KSP</KSP>
+    <BDA>..\GameData\BDArmory\Plugins\BDArmory.dll</BDA>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(KSP)\KSP_x64_Data\Managed\UnityEngine*.dll"><Private>false</Private></Reference>
+    <Reference Include="$(KSP)\KSP_x64_Data\Managed\Assembly-CSharp.dll"><Private>false</Private></Reference>
+    <Reference Include="$(KSP)\GameData\000_Harmony\0Harmony.dll"><Private>false</Private></Reference>
+    <Reference Include="$(KSP)\GameData\LunaMultiplayer\Plugins\LmpClient.dll"><Private>false</Private></Reference>
+    <Reference Include="$(BDA)"><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
